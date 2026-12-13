@@ -7,7 +7,11 @@ from google.genai import types
 
 load_dotenv()
 app = Flask(__name__)
-CORS(app, resources={r"/api/*": {"origins": ["http://localhost:5173", "http://127.0.0.1:5173"]}})
+CORS(app, origins=[
+    "http://localhost:5173",
+    "https://dsa-instructor-ai-sigma.vercel.app",
+    "https://dsa-instructor-19wzkpx1u-likhita6.vercel.app"
+])
 
 API_KEY = os.getenv("GEMINI_API_KEY")
 MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")

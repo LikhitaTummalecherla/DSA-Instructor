@@ -13,7 +13,7 @@ import {
   Menu, X, GraduationCap, MessageSquare, ChevronRight
 } from 'lucide-react';
 
-const API = 'http://127.0.0.1:5000/api';
+const API = "https://dsa-instructor-osfe.onrender.com/api";
 const topics = ['Arrays & Strings', 'Binary Search', 'Linked Lists', 'Stacks & Queues', 'Trees & Graphs', 'Dynamic Programming'];
 const starters = [
   'Explain binary search with a Java dry run.',
